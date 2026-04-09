@@ -1,0 +1,55 @@
+{
+  "system": "keystore-json-converter",
+  "version": "1.0.0",
+  "description": "Public Proof of Reserve - Ecloud Ecosystem",
+  "credentials": {
+    "private_key": "[REDACTED_FOR_SECURITY]",
+    "authorization_tokens": "[PROTECTED_BY_NON_DISCLOSURE_AGREEMENT]",
+    "release_code": "[CONFIDENTIAL_BANK_CODE]",
+    "wallet_credentials": {
+      "wallet_address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+      "master_wallet": "0x44a7E4Dcf8C18c8754C9bb1D1F24EF832487d24F"
+    }
+  },
+  "transaction_credentials": {
+    "real_value": "4154000000.00",
+    "currency": "EUR",
+    "account_id": "DEUT[...REDACTED]3595",
+    "issuing_bank": "Deutsche Bank Germany"
+  },
+  "blockchain": {
+    "network": "ethereum-mainnet",
+    "chain_id": 1
+  },
+  "contracts": {
+    "ecloud_token": {
+      "symbol": "ECL",
+      "total_supply": "4154000000"
+    }
+  },
+  "swift_transaction_details": {
+    "transaction_reference": "DEUT893884021395",
+    "value_date": "2020-03-05",
+    "base_currency": "EUR",
+    "output_currency": "USDT",
+    "base_amount": "10579987555.00",
+    "converted_amount": "4154000000.00",
+    "exchange_rate_applied": "1.09",
+    "swift_message_reference": "20241012MT10365491003919291"
+  },
+  "node_service": {
+    "node_location": "Frankfurt, Germany",
+    "network_id": 1,
+    "node_operator": "Acme Ethereum Node Service"
+  },
+  "security_details": {
+    "encryption_algorithm": "RSA-2048",
+    "signature_algorithm": "ECDSA",
+    "hash_function": "SHA-256"
+  },
+  "signature": {
+    "authorized_signer": "payward trading ltd",
+    "timestamp": "2026-02-26 14:25:30 CET",
+    "status": "Verified_Asset_On_Ledger"
+  }
+}
